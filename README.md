@@ -2,12 +2,23 @@
 
 - **Name / USN:** Student 8038
 - **Repository:** `digital-detective-8038`
+- **GitHub URL:** https://github.com/anurrag983/digital-detective-8038
 - **System:** macOS (Apple Silicon arm64)
 
 ## About this project
-This repo contains my work for the Diwali Independent Learning Assignment. Over the course of these missions, I explored how my Mac works under the hood — from basic hardware and terminal commands, to operating system processes, number conversions, Python scripting, and computer networking.
+This repository contains the practical investigations, system observations, terminal experiments, and programming exercises completed for the Diwali Independent Learning Assignment: *The Digital Detective*.
 
-Each mission was done one by one and committed separately.
+Each mission was conducted sequentially, documented in its dedicated folder, and committed separately.
+
+## Topics Explored
+During this assignment, the following core topics were explored:
+- Computer hardware, software classification, and the IPOS (Input, Processing, Output, Storage) cycle.
+- Command-line operations, file navigation, pipelines, redirection, and package management in the Terminal.
+- Operating system architecture, process monitoring (PIDs), file permissions, and storage management.
+- Program translation and execution: compiled languages vs. interpreted languages.
+- Number systems (binary, decimal, hexadecimal), bit-level arithmetic, and text encodings (ASCII & UTF-8).
+- Version control workflows with Git: staging, committing, branching, and GitHub Pull Requests.
+- Computer networking topologies, diagnostic tools (`ping`, `nslookup`), DNS resolution, and client-server communication.
 
 ## Mission Index
 - [Mission 0: Workspace Setup](mission-00-setup/README.md)
@@ -21,11 +32,11 @@ Each mission was done one by one and committed separately.
 - [Mission 8: Final Review & Submission Checklist](mission-08-final-report/README.md)
 
 ## How to run the Number Converter
-Go to your terminal and run:
+From the repository root folder, run:
 ```bash
 python3 mission-05-numbers-data/number_converter.py
 ```
-Type any positive number (like 42 or 255) and it will print the binary and hex values.
+Enter any positive integer (e.g., 42 or 255) when prompted to view its binary and hexadecimal equivalents.
 
 ## My Learning
 During this assignment, I learned how data flows through the IPOS cycle, how to manage files and pipelines using terminal commands on macOS, how numbers are represented at the bit level in binary and hexadecimal, and how Git branches facilitate collaboration.

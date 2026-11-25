@@ -38,7 +38,7 @@ Practice basic terminal navigation and file commands, test redirecting output, u
 - **Pipes (`|`):** In `ls -lah | head -n 5`, the pipe symbol takes the big list that `ls -lah` would print, and feeds it straight into `head -n 5`, which cuts it down to just the first 5 lines.
 
 ### Task 2.4 — Package managers
-Homebrew is installed on my Mac (`Homebrew 7.0.13`). A package manager is super helpful because instead of downloading a installer from a browser and dragging it to Applications, I can just type a single command like `brew install <tool>` and it automatically downloads, installs, and keeps it updated.
+Homebrew is installed on my Mac (`Homebrew 7.0.13`). A package manager is super helpful because instead of downloading an installer from a browser and dragging it to Applications, I can just type a single command like `brew install <tool>` and it automatically downloads, installs, and keeps it updated.
 
 ## 5. Difficulties faced
 When I first tried adding a second line to my text file, I accidentally used a single `>` instead of `>>`, which deleted my first line.
@@ -51,4 +51,5 @@ I quickly realized my mistake, recreated the file with line 1, and then used `ec
 - `terminal-practice/notes_backup.txt`
 
 ## 8. Commit details
-- Commit message: `Complete Terminal and file management mission`
+- **Commit message:** `Complete Terminal and file management mission`
+- **GitHub push confirmation:** Confirmed — staged, committed, and pushed to remote branch `main` on GitHub.

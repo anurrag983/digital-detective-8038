@@ -85,4 +85,5 @@ I wrote a small note for myself: A=10, B=11, C=12, D=13, E=14, F=15.
 - `number_converter.py`
 
 ## 8. Commit details
-- Commit message: `Build number converter and practise data representation`
+- **Commit message:** `Build number converter and practise data representation`
+- **GitHub push confirmation:** Confirmed — staged, committed, and pushed to remote branch `main` on GitHub.

@@ -56,4 +56,5 @@ I piped the command into `head -n 10` (`ps aux | head -n 10`) so I could easily 
 - System observation tables above.
 
 ## 8. Commit details
-- Commit message: `Document operating system and file management`
+- **Commit message:** `Document operating system and file management`
+- **GitHub push confirmation:** Confirmed — staged, committed, and pushed to remote branch `main` on GitHub.

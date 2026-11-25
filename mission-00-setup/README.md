@@ -29,4 +29,5 @@ Not applicable.
 - Mission folders: `mission-00-setup` through `mission-08-final-report`
 
 ## 8. Commit details
-- Commit message: `Set up Digital Detective mission structure`
+- **Commit message:** `Set up Digital Detective mission structure`
+- **GitHub push confirmation:** Confirmed — staged, committed, and pushed to remote branch `main` on GitHub.

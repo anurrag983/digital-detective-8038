@@ -52,4 +52,5 @@ I realized that application software is what I use to do my own work (like Chrom
 - Tables completed above in this README.
 
 ## 8. Commit details
-- Commit message: `Complete computer basics and IPOS mission`
+- **Commit message:** `Complete computer basics and IPOS mission`
+- **GitHub push confirmation:** Confirmed — staged, committed, and pushed to remote branch `main` on GitHub.

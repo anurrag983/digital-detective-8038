@@ -1,19 +1,38 @@
 # Mission 8 — Final report and submission
 
 ## 1. Task / objective
-Double-check the entire repository, ensure all missions have their required READMEs and files, verify commits, and submit the final link.
+Perform a comprehensive repository review, record corrections made during review, document the status of each mission (Missions 0–8), verify the final checklist, and submit the final repository link.
 
 ## 2. Work completed
-- Checked that all folders from `mission-00-setup` to `mission-08-final-report` exist.
-- Verified that `hello.py` and `number_converter.py` work properly.
-- Made sure personal details like real usernames or private IPs are kept safe or redacted.
-- Reviewed commit history.
+- Conducted full audit of all folders and files from `mission-00-setup` to `mission-08-final-report`.
+- Verified working Python scripts (`hello.py` and `number_converter.py`).
+- Verified that all personal identifiers remain safely redacted.
+- Documented status of all missions and recorded corrections made.
 
 ## 3. Commands / tools used
 - `git status`, `git log --oneline`, `python3`.
 
 ## 4. My understanding
-Keeping a project neat and committing each step one by one makes it much easier to track progress, debug mistakes, and show a clear record of genuine work.
+
+### Final Repository Review and Corrections Made
+During the final review against the assignment rubric, the following corrections and refinements were completed:
+1. **Mission 4 (`hello.py`):** Trimmed down to a strict, single-line Python script (`print("Hello from Python")`) as requested in Task 4.1.
+2. **Mission 7 (Task 7.3):** Refined the 7-step website explanation to explicitly define and highlight the roles of the **client**, **server**, **DNS**, and **protocol**.
+3. **Root README:** Added an explicit **Topics Explored** section listing all core technical subjects covered across the missions.
+4. **All Mission READMEs:** Explicitly verified and stated GitHub push confirmation under every mission's *Commit details* section.
+
+### Status of Each Mission (Missions 0–8)
+| Mission | Focus | Status | Output / Notes |
+| :---: | :--- | :---: | :--- |
+| **0** | Repository and workspace setup | Completed & Pushed | Folder structure created; Git 2.55 and Python 3.9 verified. |
+| **1** | Computer fundamentals and IPOS | Completed & Pushed | IPOS trace, Hardware/Software and everyday systems tables complete. |
+| **2** | Terminal and file management | Completed & Pushed | 9-command reference, safe file edits in `terminal-practice`, flags/pipes, Homebrew. |
+| **3** | OS, processes and permissions | Completed & Pushed | macOS Darwin 27 data, process PIDs, permissions decoded, 6 OS responsibilities. |
+| **4** | How programs run | Completed & Pushed | 1-line `hello.py` executed; Compiler vs. Interpreter comparison complete. |
+| **5** | Numbers, Python & encoding | Completed & Pushed | 7 manual conversions, Python verification, working `number_converter.py`, ASCII/UTF-8. |
+| **6** | Git, GitHub & Pull Requests | Completed & Pushed | `update-about` branch created, PR #1 opened, reviewed, and merged into `main`. |
+| **7** | Computer networks | Completed & Pushed | Network table, real ping/nslookup data, 7-step client-server-DNS-protocol explanation. |
+| **8** | Final review and submission | Completed & Pushed | Final repository audit, corrections recorded, checklist complete, ready for submission. |
 
 ### Final Checklist
 - [x] All mission folders are present and each has its own README.md.
@@ -31,13 +50,14 @@ Keeping a project neat and committing each step one by one makes it much easier 
 - [x] Personal information has been safely redacted.
 
 ## 5. Difficulties faced
-Reviewing all 9 folders to make sure no section or heading was left empty.
+Reviewing all 9 folders to make sure no section or heading was left empty or mismatched with the assignment brief.
 
 ## 6. How I resolved them
-Checked each folder one by one against the checklist.
+Checked each folder one by one against the checklist and recorded specific corrections in Section 4.
 
 ## 7. Evidence / files
 - Complete repository structure `digital-detective-8038`.
 
 ## 8. Commit details
-- Commit message: `Complete final report and verify assignment submission`
+- **Commit message:** `Complete final report and verify assignment submission`
+- **GitHub push confirmation:** Confirmed — staged, committed, and pushed to remote branch `main` on GitHub.

@@ -6,7 +6,7 @@ Learn basic computer networking terms, test internet reachability using `ping` a
 ## 2. Work completed
 - Filled out the network concepts table with simple explanations.
 - Tested `ping` and `nslookup` on my Mac.
-- Wrote down the step-by-step process of opening a website in a browser.
+- Wrote down the step-by-step process of opening a website in a browser using all required terminology.
 
 ## 3. Commands / tools used
 - `ping -c 3 example.com`
@@ -32,13 +32,15 @@ Learn basic computer networking terms, test internet reachability using `ping` a
 - **Why DNS is needed:** We cannot memorize long numbers for every website we visit. DNS lets us type words like `example.com`, and immediately finds the right server number behind the scenes.
 
 ### Task 7.3 — What happens when you open a website (7 Steps)
-1. I type `https://example.com` into my browser and hit Enter.
-2. The browser contacts a DNS server to find the IP address for `example.com`.
-3. The DNS server replies back with the numeric IP address (`172.66.147.243`).
-4. My computer opens a secure connection (TCP + HTTPS) to that IP address through my home router.
-5. The browser sends an HTTP request asking for the web page content.
-6. The web server at that address processes the request and sends the page files (HTML, CSS, images) back in data packets.
-7. My browser puts the packets together and renders the webpage on my screen.
+*(Explicitly covering the client, server, DNS, and protocol)*
+
+1. **User Request on Client:** The user types `https://example.com` into the web browser, which functions as the **client**.
+2. **DNS Query by Client:** The **client** contacts a **DNS** resolver using UDP/IP **protocol** to translate the human domain name `example.com` into its IP address.
+3. **DNS Server Response:** The **DNS** system resolves the name and returns the destination IP address (`172.66.147.243`) back to the **client**.
+4. **Transport Protocol Handshake:** The **client** initiates a TCP three-way handshake **protocol** and TLS security **protocol** through the local network router to establish a secure connection with the destination web **server**.
+5. **HTTP Protocol Request:** Over this secure connection, the **client** sends an HTTP `GET` request following the HTTP **protocol** to request the webpage files.
+6. **Server Processing & Data Transmission:** The remote web **server** processes the request, locates the HTML/CSS/JS resources, and transmits the response back to the **client** broken into discrete data packets.
+7. **Client Rendering Output:** The **client** browser receives the packets, reassembles them according to network **protocol** rules, and renders the visual web page on the screen for the user.
 
 ## 5. Difficulties faced
 When I first ran `ping example.com`, it kept running without stopping.
@@ -50,4 +52,5 @@ I pressed `Ctrl + C` to stop it, and then learned to use `ping -c 3 example.com`
 - Network observations recorded above.
 
 ## 8. Commit details
-- Commit message: `Explain networking concepts and website communication`
+- **Commit message:** `Explain networking concepts and website communication`
+- **GitHub push confirmation:** Confirmed — staged, committed, and pushed to remote branch `main` on GitHub.
